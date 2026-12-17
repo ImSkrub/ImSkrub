@@ -1,4 +1,4 @@
-# Hi, I'm Esteban Aberastury 👋
+# Hi, I'm Esteban Aberastury
 
 **Technical Art student** · Unity & Unreal Engine · shaders, VFX, look-dev and optimization
 
@@ -13,7 +13,7 @@ Video Game Development student at **UADE** (Buenos Aires, Argentina). I like tak
 | **Programación Gráfica 2** · course project | Unreal Engine 5.5 | Niagara ice VFX set, surface-aware footstep dust (Physical Materials), post-process materials, 4-layer landscape material, Lumen vs. baked lighting. |
 | **GraphicalProgramming** · sci-fi shader showcase, course project (team) | Unity · Amplify | Hologram, energy shield, glitch post-process driven by a trigger zone, layered Earth globe and UI rendered through a Render Texture. |
 
-Breakdowns and videos of the course projects: ArtStation *(coming soon)*.
+Breakdowns and videos of the course projects: [ArtStation](https://www.artstation.com/esteban-aberastury).
 
 ## Toolbox
 
@@ -25,7 +25,7 @@ Breakdowns and videos of the course projects: ArtStation *(coming soon)*.
 
 🇦🇷 Spanish (native) · 🇬🇧 English (C1, Cambridge) · 🇩🇪 German (B1)
 
-- 🎨 ArtStation: *coming soon*
 - 🎮 itch.io: [eaberastury.itch.io](https://eaberastury.itch.io)
+- 🎨 ArtStation: [artstation.com/esteban-aberastury](https://www.artstation.com/esteban-aberastury)
 - 💼 LinkedIn: [linkedin.com/in/esteban-aberastury](https://www.linkedin.com/in/esteban-aberastury/)
 - ✉️ estebanaberastury@gmail.com
